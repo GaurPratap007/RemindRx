@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">RemindRx</string>
+    
+    <!-- Onboarding -->
+    <string name="select_language">भाषा चुनें</string>
+    <string name="english">English</string>
+    <string name="hindi">हिन्दी</string>
+    <string name="continue_btn">जारी रखें</string>
+    
+    <!-- Profile -->
+    <string name="profile_setup">प्रोफ़ाइल सेटअप</string>
+    <string name="name">नाम</string>
+    <string name="age">उम्र</string>
+    <string name="weight">वजन (किलो)</string>
+    <string name="conditions">चिकित्सा स्थितियां</string>
+    <string name="allergies">एलर्जी</string>
+    <string name="emergency_contact">आपातकालीन संपर्क</string>
+    <string name="save">सेव करें</string>
+    
+    <!-- Permissions -->
+    <string name="permissions_title">अनुमतियां आवश्यक</string>
+    <string name="notification_permission_desc">आपको समय पर याद दिलाने के लिए हमें सूचना अनुमति की आवश्यकता है। यह आपके स्वास्थ्य के लिए आवश्यक है।</string>
+    <string name="grant_permission">अनुमति दें</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_medicines">मेरी दवाइयाँ</string>
+    <string name="nav_bp">बीपी ट्रैकर</string>
+    <string name="nav_reference">संदर्भ</string>
+    
+    <!-- Home -->
+    <string name="home_title">डैशबोर्ड</string>
+    <string name="add_medicine">दवा जोड़ें</string>
+    <string name="no_medicines">अभी तक कोई दवा नहीं जोड़ी गई</string>
+    <string name="add_first_medicine">अपनी पहली दवा जोड़ें</string>
+    <string name="upcoming_doses">आगामी खुराक</string>
+    <string name="recent_logs">हाल की लॉग</string>
+    
+    <!-- Medicine -->
+    <string name="medicine_name">दवा का नाम</string>
+    <string name="brand_name">ब्रांड नाम</string>
+    <string name="generic_name">जेनेरिक नाम</string>
+    <string name="strength">शक्ति</string>
+    <string name="form">फॉर्म</string>
+    <string name="instructions">निर्देश</string>
+    <string name="schedule">अनुसूची</string>
+    <string name="daily">दैनिक</string>
+    <string name="weekly">साप्ताहिक</string>
+    <string name="one_time">एक बार</string>
+    <string name="as_needed">जरूरत पड़ने पर (PRN)</string>
+    <string name="select_days">दिन चुनें</string>
+    <string name="select_times">समय चुनें</string>
+    <string name="start_date">शुरुआती तारीख</string>
+    <string name="end_date">अंतिम तारीख (वैकल्पिक)</string>
+    <string name="refill_count">वर्तमान गोली गिनती</string>
+    <string name="refill_reminder">याद दिलाएं</string>
+    <string name="notes">नोट्स</string>
+    <string name="take_photo">फोटो लें</string>
+    <string name="choose_from_gallery">गैलरी से चुनें</string>
+    <string name="log_dose">खुराक दर्ज करें</string>
+    <string name="taken">लिया गया</string>
+    <string name="skipped">छोड़ दिया</string>
+    <string name="edit_medicine">दवा संपादित करें</string>
+    <string name="delete_medicine">दवा हटाएं</string>
+    <string name="archive_medicine">दवा संग्रहीत करें</string>
+    
+    <!-- BP Tracker -->
+    <string name="bp_tracker">बीपी ट्रैकर</string>
+    <string name="add_bp_reading">बीपी रीडिंग जोड़ें</string>
+    <string name="systolic">सिस्टोलिक</string>
+    <string name="diastolic">डायस्टोलिक</string>
+    <string name="pulse">नाड़ी</string>
+    <string name="position">स्थिति</string>
+    <string name="sitting">बैठे</string>
+    <string name="standing">खड़े</string>
+    <string name="lying">लेटे</string>
+    <string name="bp_note">नोट</string>
+    <string name="bp_history">बीपी इतिहास</string>
+    <string name="no_bp_readings">अभी तक कोई बीपी रीडिंग नहीं</string>
+    <string name="add_first_bp">अपनी पहली बीपी रीडिंग जोड़ें</string>
+    <string name="trend_chart">ट्रेंड चार्ट</string>
+    <string name="days_7">7 दिन</string>
+    <string name="days_30">30 दिन</string>
+    <string name="days_90">90 दिन</string>
+    
+    <!-- Reference -->
+    <string name="know_your_medicine">अपनी दवा जानें</string>
+    <string name="search_medicine">दवा खोजें</string>
+    <string name="uses">उपयोग</string>
+    <string name="side_effects">दुष्प्रभाव</string>
+    <string name="precautions">सावधानियां</string>
+    <string name="interaction_warning">इंटरैक्शन चेतावनी</string>
+    <string name="interaction_detected">यह दवा आपकी वर्तमान दवाओं के साथ इंटरैक्ट कर सकती है। कृपया अपने डॉक्टर से सलाह लें।</string>
+    <string name="no_results">कोई परिणाम नहीं मिला</string>
+    
+    <!-- Common -->
+    <string name="cancel">रद्द करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="ok">ठीक है</string>
+    <string name="required_field">यह फ़ील्ड आवश्यक है</string>
+    
+    <!-- Notifications -->
+    <string name="notification_reminder_title">अपनी दवा लेने का समय</string>
+    <string name="notification_reminder_body">समय है %1$s लेने का — %2$s</string>
+    <string name="notification_missed_title">खुराक छूट गई</string>
+    <string name="notification_missed_body">आप %2$s को %1$s की खुराक लेना भूल गए।</string>
+    <string name="notification_bp_alert_title">नया बीपी रीडिंग</string>
+    <string name="notification_bp_alert_body">नया बीपी रीडिंग: %1$d/%2$d mmHg. यह %3$s है।</string>
+</resources>
+
